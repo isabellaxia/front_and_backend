@@ -1,0 +1,103 @@
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+}
+
+input:focus, textarea:focus {
+  border-color: coral;
+  outline: none;
+}
+
+button:hover {
+  background-color: midnightblue;
+}
+
+.radio-group input[type="radio"]:checked {
+  border-color: yellow;
+  background-color: pink;
+  box-shadow: 0 5px 15px black;
+}
+
+.radio-group input[type="radio"]:checked + label {
+  color: indianred;
+}
+
+input:first-of-type {
+  border-radius: 10px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: lavender;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: aliceblue;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px mediumslateblue;
+  width: 100%;
+  max-width: 450px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: rebeccapurple;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.radio-group {
+  border: 2px solid midnightblue;
+  border-radius: 6px;
+  padding: 15px;
+  margin-top: 20px;
+  background-color: lavenderblush;
+}
+
+.radio-group legend {
+  font-weight: bold;
+  color: darkslategray;
+}
+
+.radio-group label {
+  font-weight: normal;
+  margin-left: 5px;
+  margin-right: 15px;
+  display: inline-block;
+}
+
+.radio-group input[type="radio"] {
+  margin-top: 10px;
+}
+
+button[type="submit"] {
+  margin-top: 25px;
+  background-color: mintcream;
+  color: darkslategray;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
