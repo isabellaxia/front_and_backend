@@ -1,0 +1,30 @@
+body {
+  background-color: #f4f4f4;
+}
+
+.color-box {
+  width: 100px;
+  height: 100px;
+  margin: 20px;
+  padding: 10px;
+}
+
+.color1 {
+  background-color: #000000;
+}
+
+.color2 {
+  background-color: rgb(200, 70, 120)
+}
+
+.color3 {
+  background-color: coral;
+}
+
+.color4 {
+  background-color: hsl(215, 80%, 68%);
+}
+
+.color5 {
+  background-color: rgb(159, 226, 191)
+}
