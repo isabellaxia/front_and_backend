@@ -1,0 +1,24 @@
+input[type="checkbox"] {
+  appearance: none;
+  border: 2px solid coral;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: white;
+  vertical-align: middle;
+  margin-right: 15px;
+}
+
+input[type='checkbox']:checked {
+  background-color: cornflowerblue;
+  border-color: darkslategray;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✓";
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  color: midnightblue;
+}
