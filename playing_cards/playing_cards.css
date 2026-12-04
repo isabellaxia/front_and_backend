@@ -1,0 +1,52 @@
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+  height: 280px;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.left {
+  display: flex;
+  align-self: flex-start;
+  flex-direction: column;
+  font-size: 48px;
+  color: coral;
+}
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  font-size: 48px;
+  color: cornflowerblue;
+}
+
+.right {
+  display: flex;
+  align-self: flex-end;
+  font-size: 48px;
+  color: rebeccapurple;
+}
+
+.left::before {
+  content: '♠';
+}
+
+.middle::before {
+  content: '♣';
+}
+
+.right::before {
+  content: '♥';
+}
