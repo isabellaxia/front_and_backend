@@ -1,0 +1,67 @@
+#house {
+  position: relative;
+  top: 350px;
+  left: 150px;
+  width: 500px;
+  height: 400px;
+  background-color: #AA4A44;
+  border: 5px solid firebrick;
+}
+
+#house div {
+  position: absolute;
+}
+
+#roof {
+  position: absolute;
+  top: 0;
+  left: -5px;
+  width: 500px;
+  height: 150px;
+  border: 5px solid saddlebrown;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  background-color: sienna;
+}
+
+#window-1 {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border: 5px solid lightskyblue;
+  background-color: aliceblue;
+  top: 170px;
+  left: 350px;
+}
+
+#window-2 {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border: 5px solid lightskyblue;
+  background-color: aliceblue;
+  top: 170px;
+  left: 50px;
+}
+
+#chimney {
+  position: absolute;
+  z-index: -1;
+  width: 70px;
+  height: 110px;
+  border: 5px solid darkslategray;
+  background-color: lightslategray;
+  top: -110px;
+  left: 330px;
+}
+
+
+#door {
+  position: absolute;
+  width: 100px;
+  height: 200px;
+  border: 5px solid ivory;
+  background-color: cadetblue;
+  top: 190px;
+  left: 200px;
+}
