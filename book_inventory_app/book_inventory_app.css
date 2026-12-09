@@ -1,0 +1,92 @@
+tr[class="read"] {
+  background-image: linear-gradient(to bottom, aliceblue 1.845rem, white 1.845rem);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to bottom, aliceblue 1.845rem, white 1.845rem);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to bottom, aliceblue 1.845rem, white 1.845rem);
+}
+
+span {
+  display: inline-block;
+}
+
+tr[class="read"] span[class="status"] {
+  border: 2px solid black;
+  background-image: linear-gradient(to bottom, lavender 1.845rem, white 1.845rem);
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid black;
+  background-image: linear-gradient(to bottom, lavender 1.845rem, white 1.845rem);
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 2px solid black;
+  background-image: linear-gradient(to bottom, lavender 1.845rem, white 1.845rem);
+}
+
+span[class="status"], span[class^="rate"] {
+  border: 2px solid black;
+  background-image: linear-gradient(to bottom, mistyrose 1.845rem, white 1.845rem);
+  height: 1.5rem;
+  width: 6rem;
+  padding: 0.2rem;
+}
+
+span[class^="rate"] > span {
+  border: 1px solid black;
+  border-radius: 50%;
+  margin: 2px;
+  height: 1rem;
+  width: 1rem;
+  background-color: #dfdfe2;
+}
+
+span[class~="one"] > span:first-child {
+  background-image: linear-gradient(gold, orange);
+}
+
+span[class~="two"] > span:nth-child(-n+2) {
+  background-image: linear-gradient(gold, orange);
+}
+
+span[class~="three"] > span {
+  background-image: linear-gradient(gold, orange);
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  color: #333;
+  padding: 2rem;
+  background-color: #f8f9fa;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 90%;
+  max-width: 850px;
+  margin: 0 auto;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e9ecef;
+}
+
+th {
+  background-color: #2b2d42;
+  color: white;
+  font-weight: 600;
+}
