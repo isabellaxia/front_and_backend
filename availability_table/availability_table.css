@@ -1,0 +1,74 @@
+:root {
+  --color2: powderblue;
+  --color3: lightpink;
+  --color4: orchid;
+  --color5: lightcoral;
+  --color1: papayawhip;
+  --color0: aliceblue;
+  --solid-border: 2px solid black;
+  --dashed-border: 2px dashed black;
+}
+
+.available-0 {
+  background-color: var(--color0);
+}
+
+.available-1 {
+  background-color: var(--color1);
+}
+
+.available-2 {
+  background-color: var(--color2);
+}
+
+.available-3 {
+  background-color: var(--color3);
+}
+
+.available-4 {
+  background-color: var(--color4);
+}
+
+.available-5 {
+  background-color: var(--color5);
+}
+
+.sharp td {
+  border-bottom: var(--solid-border);
+}
+
+.half td {
+  border-bottom: var(--dashed-border);
+}
+
+#legend-gradient {
+  background-image: linear-gradient(
+    to right,
+    var(--color0) 0% 16%,
+    var(--color1) 16% 33%,
+    var(--color2) 33% 50%,
+    var(--color3) 50% 66%,
+    var(--color4) 66% 83%,
+    var(--color5) 83% 100%
+  );
+  width: 100px;
+  height: 15px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: sans-serif;
+  margin: 10px;
+  padding: 10px;
+}
+
+table {
+  padding: 6px 12px;
+  border-collapse: collapse;
+  margin: 10px;
+}
+
