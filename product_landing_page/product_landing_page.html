@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Product Landing Page</title>
+    <link href="styles.css" rel="stylesheet">
+  </head>
+
+<body>
+  <header id="header">
+    <img id="header-img" src="https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png" alt="freecodecamp logo">
+    <nav id="nav-bar">
+      <a class="nav-link" href="#part1">Part 1</a>
+      <a class="nav-link" href="#part2">Part 2 </a>
+      <a class="nav-link" href="#part3">Part 3 </a>
+    </nav>
+  </header>
+  <section id="part1">
+    <h2>Video</h2>
+    <video id="video" controls width="640" height="360">
+        <source src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.mp4" type="video/mp4">
+        <track
+          src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.vtt"
+          kind="subtitles"
+          srclang="en"
+          label="English (CC)">
+    </video>
+  </section>
+  <section id="part2">
+    <h2>Form</h2>
+    <form id="form" action="https://www.freecodecamp.org/email-submit">
+      <label for="email" name="email" class="email">Email: </label>
+      <input required type="email" id="email" class="email" name="email" placeholder="example@example.com"></input>
+      <input id="submit" type="submit" value="Submit"></input>
+    </form>
+  </section>
+  <section id="part3">
+    <h2>Information</h2>
+    <p>The map() method is a fundamental tool in modern programming, particularly in functional programming languages like JavaScript, Python, and Java. At its core, it is used to transform every item in a collection—such as an array or a list—by applying a specific function to each element. Instead of altering the original data structure, map() creates and returns a brand-new collection containing the results of those transformations, ensuring that the resulting collection always has the exact same length as the original.</p>
+    <p>One of the primary reasons developers favor the map() method is its commitment to immutability. Traditional loops, such as for or while loops, often rely on mutating existing arrays or pushing items into a pre-declared empty array, which can introduce unintended side effects and make code harder to debug. By returning a fresh array without touching the original data, map() keeps your data flow predictable and aligns with clean, declarative coding practices. You simply state what you want each element to become, rather than writing out the step-by-step mechanics of iterating through indices.</p>
+    <p>In real-world applications, map() shines when dealing with data formatting and user interface rendering. For instance, if you fetch a list of user objects from an API, you might use map() to extract only their email addresses or to combine their first and last names into a single display string. In front-end frameworks like React, map() is the standard way to turn an array of data into a list of visual components, such as rendering a series of product cards or navigation links dynamically on a webpage.</p>
+    <p>Despite its versatility, it is important to use map() for its intended purpose: data transformation. Because it always allocates memory for a new array, using map() purely to trigger side effects—like logging values to the console or updating external variables without using the returned array—is considered an anti-pattern. In those scenarios, a method like forEach() is much more appropriate. When you actually need a newly shaped dataset, however, map() remains one of the cleanest and most readable tools available.
+    </p>
+  </section>
+</body>
+
+</html>
