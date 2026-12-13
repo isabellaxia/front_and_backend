@@ -1,0 +1,13 @@
+console.log("Hello! I'm your coding fun fact guide!");
+let botName = "Ted";
+let botLocation = "Earth";
+let favoriteLanguage = "Python";
+console.log("My name is " + botName + " and I live on " + botLocation + ".");
+console.log("My favorite programming language is " + favoriteLanguage + ".");
+let codingFact = "A fun fact about " + favoriteLanguage + " is that it's used in AI development.";
+console.log(codingFact);
+codingFact = "Another fun fact about " + favoriteLanguage + " is that it's a higher level language";
+console.log(codingFact);
+codingFact = "Another fun fact about " + favoriteLanguage + " is that it's object oriented";
+console.log(codingFact);
+console.log("It was fun sharing these facts with you. Goodbye! - " + botName + " from " + botLocation + ".");
